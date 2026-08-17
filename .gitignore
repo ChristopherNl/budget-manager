@@ -1,0 +1,25 @@
+# Données et configuration locales
+# Note: localStorage est dans le navigateur, pas dans les fichiers,
+# mais on ignore tout de même les fichiers de données potentiels
+
+# Fichiers de données
+*.json
+*.csv
+*.pdf
+
+# Configuration locale
+.env
+config.local.js
+
+# Dossiers
+node_modules/
+assets/data/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
